@@ -4,14 +4,14 @@ Shared guidance for SoulFire's identity, product language, and naming across rep
 
 ![SoulFire cyan flame on a dark background](assets/icons/icon-rounded.svg)
 
-SoulFire automates Minecraft players for server testing, automation, and development.
-People use the app, CLI, SDKs, and visual scripts to observe and control bots.
+SoulFire is a Minecraft bot platform. Its bots run the real game client.
+People use them to automate gameplay, stress test their own servers, and build bots from the app, CLI, SDKs, API, or visual scripts.
 
 ## Find guidance
 
 | Guide | Use it to |
 | --- | --- |
-| [Positioning](positioning.md) | Describe SoulFire and its audience. |
+| [Positioning](positioning.md) | Describe SoulFire, its uses, and its audience. Copy descriptions from here. |
 | [Terminology](terminology.md) | Understand objects, ownership, and lifetimes. |
 | [Naming](naming.md) | Name features, controls, plugins, and APIs. |
 | [Writing](writing.md) | Write clear product text and documentation. |
@@ -26,6 +26,7 @@ This repository does not change an API, file format, or released feature by itse
 
 [Proposals](proposals/README.md) contain changes that need a maintainer decision.
 [Decision 001](decisions/001-display-name-migration.md) accepts **Project** and the selected display-name migration.
+[Decision 002](decisions/002-positioning.md) accepts the platform positioning.
 Implementation and release remain separate from acceptance. Other proposal items remain unapproved.
 
 [Decision records](decisions/README.md) document accepted or rejected proposals and their implementation plans.
@@ -39,7 +40,7 @@ Link to these guides from repository instructions instead of copying them.
 ## Related repositories
 
 - [SoulFire](https://github.com/soulfiremc-com/SoulFire): server, CLI, protocol, and SDKs.
-- [SoulFireClient](https://github.com/soulfiremc-com/SoulFireClient): desktop, web, and mobile app.
+- [SoulFireClient](https://github.com/soulfiremc-com/SoulFireClient): the SoulFire app for desktop, web, and mobile.
 - [SoulFire documentation](https://soulfiremc.com/docs): installation and usage guides.
 
 ## License

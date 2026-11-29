@@ -1,6 +1,7 @@
 # Decisions
 
 [Decision 001: Accept the display-name migration](001-display-name-migration.md) accepts the selected names in Proposal 004.
+[Decision 002: Accept the platform positioning](002-positioning.md) accepts Proposal 005.
 The current guides reflect that decision. Other items in [proposals](../proposals/README.md) remain unapproved.
 Acceptance, implementation, and release are separate states.
 

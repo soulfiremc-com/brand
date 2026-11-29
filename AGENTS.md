@@ -10,7 +10,7 @@ Read the relevant proposal before changing a disputed term.
 
 - Keep current vocabulary in the guides and unapproved renames in proposals/.
 - Project is the accepted display name. Preserve `instance` in existing public and persisted identifiers.
-- Follow decision 001 for accepted display names; other proposal items remain unapproved.
+- Follow decision 001 for accepted display names and decision 002 for positioning. Other proposal items remain unapproved.
 - Do not infer acceptance from publication or a merged proposal document.
 - Record explicit maintainer decisions in decisions/.
 - Preserve exact API identifiers, package names, stored IDs, and serialized node types.

@@ -9,6 +9,7 @@ Publication does not approve a rename or change released behavior.
 | [002: Feature names](002-feature-names.md) | Proposed | Built-in plugins, visual nodes, SDK ownership, and lifecycle terms. |
 | [003: Interface system](003-interface-system.md) | Proposed | Color roles, typography and density, icons, actions, interface states, and guided setup. |
 | [004: Display-name migration](004-naming-migration.md) | Accepted in [Decision 001](../decisions/001-display-name-migration.md) | Coordinated product, feature, and node display names, compatibility, and rollout. |
+| [005: Positioning](005-positioning.md) | Accepted in [Decision 002](../decisions/002-positioning.md) | Product category, descriptions, uses, audience, and permission wording. |
 
 ## Make a proposal
 
